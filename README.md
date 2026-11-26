@@ -1,2 +1,3 @@
 # Clipperhopper.ai
-let me keep it simple i used to stream game on yt and i need to turn my yt video into clipped shorts for youtube and instagram reel but i could find a free tool for that even tho i found free open source i cant run that on my laptop which have 4gb ram so.. i planned to create my own and i thought to put this on public
+I used to stream games on YouTube, and I wanted to turn my livestream recordings into short clips for YouTube Shorts and Instagram Reels. However, I couldn't find a completely free tool that met my needs. Although I found some free, open-source alternatives, my laptop only has 4GB of RAM, which makes it difficult to run them.
+So, I decided to build my own AI-powered video clipping tool and make it publicly available for other content creators to use.
